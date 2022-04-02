@@ -1,5 +1,5 @@
 # Proyecto Pruebas automatizadas 
-"The Software Design Company (TSDC)"
+##"The Software Design Company (TSDC)"
 
 ***
 ## Integrantes
