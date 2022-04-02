@@ -1,4 +1,4 @@
-# Proyecto E-Porra
+# Curso de pruebas automatizadas de software
 
 ***
 ## Integrantes
