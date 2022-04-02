@@ -1,7 +1,7 @@
-#### Modelo Conceptual
+#### Modelo "The Software Design Company"
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Modelo de GUI del sistema](Modelo-de-GUI-del-sistema)
-* [Modelo de GUI del sistema](Modelo-de-GUI-del-sistema)
+* [Modelo de dominio](Modelo-de-dominio)
 
 
 ***
@@ -16,6 +16,4 @@
 ***
 #### Inventario de pruebas
 * [Inventario de pruebas](Inventario-de-pruebas)
-
-
 ***
