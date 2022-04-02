@@ -1,4 +1,4 @@
-# Proyecto Ghost
+# Proyecto Pruebas automatizadas "The Software Design Company (TSDC)"
 
 ***
 ## Integrantes
