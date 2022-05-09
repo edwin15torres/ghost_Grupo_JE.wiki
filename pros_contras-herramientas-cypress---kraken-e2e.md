@@ -1,0 +1,1 @@
+### Pros y Contras- Pruebas E2E Kraken y Cypress
