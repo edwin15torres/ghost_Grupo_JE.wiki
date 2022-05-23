@@ -111,11 +111,11 @@
 | 107 | Crear perfil con 500 carácter en  password                                          | Aleatorio                   | Negativa          | Cypress               |
 | 108 | Modificar nombre  del perfil                                                        | Pseudo aleatorio            | Positiva          | Cypress               |
 | 109 | Modificar password  del perfil                                                      | Pseudo aleatorio            | Positiva          | Cypress               |
-| 110 | Crear perfil con metadata  location valido                                          | Pseudo aleatorio            | Positiva          | Cypress               |
-| 111 | Crear perfil con metadata  Facebook valido                                          | Pseudo aleatorio            | Positiva          | Cypress               |
-| 112 | Crear perfil con metadata  name valido                                              | Pseudo aleatorio            | Positiva          | Cypress               |
-| 113 | Crear perfil con metadata  slug valido                                              | Pseudo aleatorio            | Positiva          | Cypress               |
-| 114 | Crear perfil con metadata  website valido                                           | Pseudo aleatorio            | Positiva          | Cypress               |
+| 110 | Crear perfil con metadata  location válido                                          | Pseudo aleatorio            | Positiva          | Cypress               |
+| 111 | Crear perfil con metadata  Facebook válido                                          | Pseudo aleatorio            | Positiva          | Cypress               |
+| 112 | Crear perfil con metadata  name válido                                              | Pseudo aleatorio            | Positiva          | Cypress               |
+| 113 | Crear perfil con metadata  slug válido                                              | Pseudo aleatorio            | Positiva          | Cypress               |
+| 114 | Crear perfil con metadata  website válido                                           | Pseudo aleatorio            | Positiva          | Cypress               |
 | 115 | Crear perfil con metadata  twitter válido                                           | Pseudo aleatorio            | Positiva          | Cypress               |
 | 116 | Crear perfil con metadata  bio válido                                               | Pseudo aleatorio            | Positiva          | Cypress               |
 | 117 | Crear perfil con metadata  location inválido                                        | Pseudo aleatorio            | Negativa          | Cypress               |
